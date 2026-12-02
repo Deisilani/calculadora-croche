@@ -1,0 +1,10 @@
+{
+  "description": "Calculate accurate quotes for crochet artisans by inputting products, materials, hours, and costs with an intuitive, responsive expense calculator.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
